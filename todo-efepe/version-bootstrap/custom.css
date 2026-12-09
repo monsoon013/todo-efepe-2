@@ -1,0 +1,15 @@
+*,*::after, *::before{
+    margin: 0;
+    box-sizing: border-box;
+    padding: 0;
+}
+
+body{
+    padding: 1rem;
+    min-height: 100vh;
+}
+
+aside, main{
+    border: 1px solid #000;
+    border-radius: 1rem;
+}
